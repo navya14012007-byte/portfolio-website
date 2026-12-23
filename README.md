@@ -1,2 +1,2 @@
-# portfolio-website
-this website have my information , knowledge and expierence.
+# Portfolio-website
+This website have my information , knowledge and expierence.
